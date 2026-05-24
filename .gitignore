@@ -26,6 +26,7 @@ frontend/yarn-debug.log*
 frontend/yarn-error.log*
 
 # Runtime files
+docs/
 storage/
 celerybeat-schedule*
 *.db
