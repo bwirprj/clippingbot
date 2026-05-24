@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Runtime files
+storage/
+celerybeat-schedule*
+*.db
+*.sqlite3
+*.sqlite3-*
+*.pid
+*.log
+
+# Generated media and subtitles
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.vtt
+*.ass

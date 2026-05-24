@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic-settings==2.7.1
+celery[redis]==5.4.0
+redis==5.2.1
+httpx==0.28.1
+yt-dlp>=2025.1.15
+mediapipe==0.10.35
+opencv-contrib-python==4.13.0.92
+Pillow==11.1.0
+imageio-ffmpeg==0.6.0
+python-dotenv==1.0.1
